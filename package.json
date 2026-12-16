@@ -1,0 +1,12 @@
+{
+  "name": "uno-arena",
+  "version": "1.0.0",
+  "description": "CS315 Final Project - Multiplayer UNO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
